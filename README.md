@@ -6,11 +6,11 @@ Projeto de modelagem e implementação de um banco de dados para uma clínica.
 
 ### Modelo conceitual
 
-![Modelo conceitual da clínica](<Captura de tela 2026-12-19 112337.png>)
+![Modelo conceitual da clínica](<Print modelo conceitual.png>)
 
 ### Modelo lógico
 
-![Modelo lógico da clínica](<Captura de tela 2026-12-19 112513.png>)
+![Modelo lógico da clínica](<Print modelo lógico.png>)
 
 ## Estrutura
 
